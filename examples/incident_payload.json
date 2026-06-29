@@ -1,0 +1,18 @@
+{
+  "incident_id": "INC-8492",
+  "alert_name": "HighMemoryUsage",
+  "severity": "critical",
+  "service": "payment-processor-api",
+  "environment": "production",
+  "cluster": "eks-prod-sa-east-1",
+  "namespace": "finance",
+  "started_at": "2023-10-25T14:32:00Z",
+  "metrics": {
+    "memory_usage_percent": 98.5,
+    "cpu_usage_percent": 45.2
+  },
+  "annotations": {
+    "description": "Service payment-processor-api is using 98.5% of its allocated memory limit.",
+    "runbook_url": "https://wiki.company.com/runbooks/high-memory"
+  }
+}

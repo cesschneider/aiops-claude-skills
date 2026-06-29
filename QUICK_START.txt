@@ -1,0 +1,32 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                   AIOps with Claude Skills - Quick Start                     ║
+║                                                                              ║
+║  Repository: https://github.com/cesarschneider/aiops-claude-skills           ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+1. CLONE THE REPOSITORY
+   $ git clone https://github.com/cesarschneider/aiops-claude-skills.git
+   $ cd aiops-claude-skills
+
+2. RUN THE SETUP
+   $ bash scripts/setup.sh
+
+3. TEST THE FIRST SKILL
+   $ node skills/provision-database/index.js examples/DATABASE.spec.md
+
+4. EXPLORE THE DOCUMENTATION
+   - README.md: Project overview
+   - docs/GETTING_STARTED.md: Detailed getting started guide
+   - docs/ARCHITECTURE.md: Understand the workflow
+   - docs/CONTRIBUTING.md: How to contribute new skills
+
+5. NEXT STEPS
+   - Modify Terraform templates in terraform/
+   - Create your own Claude Skills based on the examples
+   - Integrate with your CI/CD pipeline
+
+═══════════════════════════════════════════════════════════════════════════════
+
+Presented by César Schneider
+Website: cesarschneider.dev
+LinkedIn: linkedin.com/in/cesarschneider

@@ -1,0 +1,26 @@
+{
+  "name": "aiops-claude-skills",
+  "version": "1.0.0",
+  "description": "Claude Skills for intelligent infrastructure automation with Spec-Driven Development",
+  "main": "skills/provision-database/index.js",
+  "scripts": {
+    "setup": "bash scripts/setup.sh",
+    "deploy-skills": "bash scripts/deploy-skills.sh",
+    "provision-db": "node skills/provision-database/index.js",
+    "remediate": "python3 skills/remediate-incident/remediate.py"
+  },
+  "keywords": [
+    "aiops",
+    "claude",
+    "infrastructure",
+    "automation",
+    "terraform",
+    "kubernetes"
+  ],
+  "author": "César Schneider",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cesarschneider/aiops-claude-skills.git"
+  }
+}
